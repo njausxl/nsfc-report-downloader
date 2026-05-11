@@ -1,0 +1,4 @@
+interface:
+  display_name: "NSFC Report Downloader"
+  short_description: "Download NSFC reports to PDFs."
+  default_prompt: "Download public NSFC final reports from a keyword, detail URL, or project ID and create individual and merged PDFs."
